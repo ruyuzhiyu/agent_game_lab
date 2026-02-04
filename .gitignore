@@ -1,0 +1,31 @@
+# Environment and secrets
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Logs, cache, results
+logs/
+cache/
+*.log
+agent_game_lab/results/
+agent_game_lab/backups/
+
+# Temporary
+*.tmp
+temp_*
+.claude/

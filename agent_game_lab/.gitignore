@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs and Cache
+logs/
+cache/
+*.log
+
+# Environment variables
+.env
+
+# Temporary files
+*.tmp
+temp_*
+tmpclaude-*
+
+# Claude specific
+.claude/
+
+# Results and backups
+results/
+backups/
